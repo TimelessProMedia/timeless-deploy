@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="e282c02d-def1-4d48-81f5-734c642dba12";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -839,7 +839,7 @@
 <script>
     // ─── EmailJS Init ───
     (function() {
-        emailjs.init("llxjY_clsxubbvZor");
+        emailjs.init({ publicKey: "llxjY_clsxubbvZor" });
     })();
 
     function sendEmail(e) {
